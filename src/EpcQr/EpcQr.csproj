@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFramework>net8.0</TargetFramework>
+    <TargetFrameworks>net8.0;net10.0</TargetFrameworks>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <LangVersion>latest</LangVersion>
@@ -11,7 +11,7 @@
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
 
     <PackageId>EpcQr.Net</PackageId>
-    <Version>1.0.0</Version>
+    <Version>1.1.0</Version>
     <Authors>Israel Iyonsi</Authors>
     <Description>Correct, zero-dependency builder and parser for the EPC069-12 "Scan2Pay" QR payload (GiroCode / EPC QR) that encodes a SEPA Credit Transfer across the Eurozone. Strict line order, version 001/002 rules, EUR amount formatting, deterministic, offline, Native AOT clean. The European SEPA twin of MerchantQr.Net.</Description>
     <PackageTags>epc;giro-code;girocode;sepa;qr;credit-transfer;payments;sct;fintech</PackageTags>
